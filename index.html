@@ -9,54 +9,85 @@
             font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
             line-height: 1.6;
             margin: 20px;
+            background-color: #f4f7f6;
+            color: #333;
         }
         .container {
             max-width: 800px;
             margin: auto;
-            padding: 20px;
+            padding: 25px;
             border: 1px solid #ddd;
-            border-radius: 10px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #ffffff;
         }
         h1, h2 {
-            color: #333;
-            border-bottom: 2px solid #eee;
+            color: #2c3e50;
+            border-bottom: 3px solid #76D7C4;
             padding-bottom: 10px;
         }
         h1 {
             text-align: center;
+            font-size: 2em;
+            color: #16A085;
         }
         ul {
-            list-style-type: '✔ ';
-            padding-left: 20px;
+            list-style-type: none;
+            padding-left: 0;
         }
         li {
-            margin-bottom: 10px;
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+        li::before {
+            content: '✔';
+            position: absolute;
+            left: 0;
+            color: #16A085;
+            font-weight: bold;
         }
         .highlight {
-            color: #d9534f;
+            color: #e74c3c;
             font-weight: bold;
+            background-color: #fef5f5;
+            padding: 2px 5px;
+            border-radius: 5px;
         }
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 20px;
+            margin-top: 25px;
         }
         th, td {
-            border: 1px solid #ddd;
-            padding: 12px;
+            border: 1px solid #e0e0e0;
+            padding: 15px;
             text-align: left;
         }
         th {
-            background-color: #f9f9f9;
+            background-color: #f7f9f9;
             font-weight: bold;
+            color: #34495e;
+            text-align: center;
+        }
+        td {
+             text-align: center;
         }
         .time {
             width: 30%;
-            text-align: center;
+            font-weight: 500;
         }
         .activity {
             width: 70%;
+            text-align: left;
+            padding-left: 20px;
+        }
+         .notice {
+            background-color: #fffbe6;
+            border-left: 5px solid #f1c40f;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
         }
     </style>
 </head>
@@ -64,70 +95,76 @@
     <div class="container">
         <h1>⭐ 4학년 가을 현장체험학습 안내 ⭐</h1>
         
-        <h2>📢 꼭 확인해주세요!</h2>
+        <h2>📢 이것만은 꼭! 기억해주세요!</h2>
         <ul>
-            [cite_start]<li><strong>체험학습 날짜:</strong> 2025년 9월 30일 (화요일) [cite: 9]</li>
-            [cite_start]<li><strong>체험학습 장소:</strong> 광주 과학관 및 빙상장 [cite: 9]</li>
-            <li><strong class="highlight">모이는 시간 및 장소:</strong> 9월 30일(화) 오전 <strong>8시 25분</strong>까지 <strong class="highlight">일정항</strong>으로 모여주세요.</li>
+            <li><strong>체험학습 날짜:</strong> 2025년 9월 30일 (화요일)</li>
+            <li><strong>체험학습 장소:</strong> 광주 과학관 및 빙상장</li>
+            <li><strong class="highlight">모이는 시간 및 장소:</strong> 9월 30일(화) 오전 <strong>8시 25분</strong>까지 <strong class="highlight">일정항</strong>으로 모여주세요. (시간 엄수!)</li>
             <li><strong>준비물:</strong>
                 <ul>
-                    <li><strong class="highlight">따뜻한 옷 (필수!):</strong> 빙상장은 매우 춥습니다. [cite_start]따뜻한 겉옷을 반드시 가방에 챙겨주세요. [cite: 12]</li>
-                    [cite_start]<li><strong class="highlight">손장갑 및 긴 양말 (필수!):</strong> 안전한 빙상 체험을 위해 꼭 필요합니다. [cite: 12]</li>
-                    [cite_start]<li><strong>간식:</strong> 다른 과자류는 피하고, <strong class="highlight">물이나 음료수</strong> 위주로 간단하게 준비하는 것을 추천합니다. [cite: 12]</li>
-                    [cite_start]<li><strong>기타:</strong> 배와 버스를 오래 타기 때문에, 멀미가 있는 학생은 반드시 미리 멀미약을 먹고 오세요. [cite: 14]</li>
+                    <li><strong class="highlight">따뜻한 옷 (필수!):</strong> 빙상장은 매우 춥습니다. 따뜻한 겉옷을 반드시 가방에 챙겨주세요.</li>
+                    <li><strong class="highlight">손장갑 및 긴 양말 (필수!):</strong> 안전한 빙상 체험을 위해 꼭 필요합니다.</li>
+                    <li><strong>간식:</strong> 다른 과자류는 피하고, <strong class="highlight">물이나 음료수</strong> 위주로 간단하게 준비하는 것을 추천합니다.</li>
+                    <li><strong class="highlight">개인 이어폰 (필수!):</strong> 버스 안에서 핸드폰을 사용할 학생은 반드시 이어폰을 챙겨주세요.</li>
                 </ul>
             </li>
-            [cite_start]<li><strong>하교 안내:</strong> 체험학습이 끝난 후 <strong class="highlight">일정항에서 보호자와 함께 하교</strong>합니다. [cite: 16] (도착 예정 시각: 오후 6시 20분) [cite_start][cite: 42]</li>
         </ul>
+
+         <div class="notice">
+            <strong>🔔 추가 안내사항</strong><br>
+            - 배와 버스를 오래 타기 때문에, 멀미가 있는 학생은 반드시 미리 멀미약을 먹고 오세요.<br>
+            - 체험학습이 끝난 후 <strong class="highlight">일정항에서 보호자와 함께 하교</strong>합니다. (도착 예정 시각: 오후 6시 20분)
+        </div>
 
         <h2>📅 세부 일정표</h2>
         <table>
             <thead>
                 <tr>
                     <th class="time">시간</th>
-                    <th class="activity">내용</th>
+                    <th class="activity" style="text-align:center;">내용</th>
                 </tr>
             </thead>
             <tbody>
                 <tr>
                     <td class="time">08:25까지</td>
-                    [cite_start]<td class="activity">일정항 집결 및 인원 확인 [cite: 42]</td>
+                    <td class="activity">일정항 집결 및 인원 확인</td>
                 </tr>
                 <tr>
                     <td class="time">08:40 ~ 09:00</td>
-                    [cite_start]<td class="activity">배 탑승 및 이동 (일정항 → 당목항) [cite: 42]</td>
+                    <td class="activity">🚢 배 탑승 및 이동 (일정항 → 당목항)</td>
                 </tr>
                 <tr>
                     <td class="time">09:00 ~ 11:00</td>
-                    [cite_start]<td class="activity">버스로 이동 (당목항 → 광주 과학관) [cite: 42]</td>
+                    <td class="activity">🚌 버스로 이동 (당목항 → 광주 과학관)</td>
                 </tr>
                 <tr>
                     <td class="time">11:00 ~ 12:30</td>
-                    [cite_start]<td class="activity">광주 과학관 관람 및 체험 [cite: 42]</td>
+                    <td class="activity">🔬 광주 과학관 관람 및 체험</td>
                 </tr>
                 <tr>
                     <td class="time">12:30 ~ 13:10</td>
-                    [cite_start]<td class="activity">점심 식사 (과학관 구내식당) [cite: 42]</td>
+                    <td class="activity">🍚 점심 식사 (과학관 구내식당)</td>
                 </tr>
                 <tr>
                     <td class="time">13:10 ~ 14:00</td>
-                    [cite_start]<td class="activity">버스로 이동 (과학관 → 빙상장) [cite: 42]</td>
+                    <td class="activity">🚌 버스로 이동 (과학관 → 빙상장)</td>
                 </tr>
                 <tr>
                     <td class="time">14:00 ~ 16:00</td>
-                    [cite_start]<td class="activity"><strong>✨ 신나는 빙상 체험 ✨</strong> [cite: 42]</td>
+                    <td class="activity"><strong>⛸️ 신나는 빙상 체험 ⛸️</strong></td>
                 </tr>
                 <tr>
                     <td class="time">16:00 ~ 18:00</td>
-                    [cite_start]<td class="activity">버스로 이동 (빙상장 → 당목항) [cite: 42]</td>
+                    <td class="activity">🚌 버스로 이동 (빙상장 → 당목항)</td>
                 </tr>
                 <tr>
                     <td class="time">18:00 ~ 18:20</td>
-                    [cite_start]<td class="activity">배 탑승 및 하교 (당목항 → 일정항) [cite: 42]</td>
+                    <td class="activity">🚢 배 탑승 및 하교 (당목항 → 일정항)</td>
                 </tr>
             </tbody>
         </table>
-        [cite_start]<p style="text-align: center; margin-top: 20px; font-size: 0.9em;">※ 현지 상황에 따라 일정이 변경될 수 있습니다. [cite: 43]</p>
+        <p style="text-align: center; margin-top: 20px; font-size: 0.9em; color: #7f8c8d;">※ 현지 상황에 따라 일정이 변경될 수 있습니다.</p>
     </div>
 </body>
 </html>
+
